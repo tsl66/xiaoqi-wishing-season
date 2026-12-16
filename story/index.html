@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf0">
   <title>小七的愿望季 · 五色乐队篇</title>
+  <script>
+    (function(){
+      const start={"#travel":["pages/01-m-2a1de72d.jpg","pages/01-l-76363b49.jpg"],"#band":["pages/05-m-6eebc76b.jpg","pages/05-l-a6c56338.jpg"],"#newyear":["pages/09-m-d05e77c6.jpg","pages/09-l-79b2037a.jpg"]};
+      const first=start[location.hash] || start["#band"];
+      const hint=document.createElement("link");
+      hint.rel="preload"; hint.as="image";
+      hint.href=first[matchMedia("(max-width: 600px)").matches ? 0 : 1];
+      hint.setAttribute("fetchpriority","high");
+      document.head.appendChild(hint);
+    })();
+  </script>
   <style>
     :root {
       --paper: #fffaf0;
@@ -191,6 +202,20 @@
       section:last-of-type figure:last-child { break-after: auto }
       img { max-height: 200mm }
     }
+    .frame { position:relative; background:var(--paper); }
+    .frame::before { content:""; display:block; padding-top:133.33333333% }
+    .frame img { position:absolute; inset:0; height:100% }
+    .waiting, .retry {
+      position:absolute; top:50%; left:50%; transform:translate(-50%, -50%);
+      text-align:center; line-height:1.7; white-space:nowrap;
+      color:var(--muted); font-size:14px; letter-spacing:.06em;
+    }
+    .retry { background:var(--gold); padding:10px 17px; border:0; border-radius:24px; cursor:pointer; color:var(--ink) }
+    @media print {
+      .waiting, .retry, .frame::before { display:none }
+      .frame img { position:static; height:auto }
+    }
+
   </style>
 </head>
 <body>
@@ -208,59 +233,137 @@
     <main>
       <section id="travel" aria-label="把山海装进书包">
         <h2>把山海装进书包</h2>
-        <figure><img src="第一周/01-云端小站.png" alt="旅行第一话　云端小站" loading="lazy"></figure>
-        <figure><img src="第一周/02-借一口山风.png" alt="旅行第二话　借一口山风" loading="lazy"></figure>
-        <figure><img src="第一周/03-海浪打拍子.png" alt="旅行第三话　海浪打拍子" loading="lazy"></figure>
-        <figure><img src="第一周/04-书包里的安可.png" alt="旅行第四话　书包里的安可" loading="lazy"></figure>
+        <figure><div class="frame" data-mobile="pages/01-m-2a1de72d.jpg" data-full="pages/01-l-76363b49.jpg" data-alt="旅行第一话　云端小站"><noscript><img width="1086" height="1448" loading="lazy" src="pages/01-l-76363b49.jpg" alt="旅行第一话　云端小站"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/02-m-1b2a0896.jpg" data-full="pages/02-l-666e1a5e.jpg" data-alt="旅行第二话　借一口山风"><noscript><img width="1086" height="1448" loading="lazy" src="pages/02-l-666e1a5e.jpg" alt="旅行第二话　借一口山风"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/03-m-d7340bd7.jpg" data-full="pages/03-l-718a82f2.jpg" data-alt="旅行第三话　海浪打拍子"><noscript><img width="1086" height="1448" loading="lazy" src="pages/03-l-718a82f2.jpg" alt="旅行第三话　海浪打拍子"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/04-m-dfc4455e.jpg" data-full="pages/04-l-679d6f34.jpg" data-alt="旅行第四话　书包里的安可"><noscript><img width="1086" height="1448" loading="lazy" src="pages/04-l-679d6f34.jpg" alt="旅行第四话　书包里的安可"></noscript></div></figure>
       </section>
       <section id="band" aria-label="给山海写首歌">
         <h2>给山海写首歌</h2>
-        <figure><img src="第二周2/01-五色乐队报到.png" alt="乐队第一话　五色乐队报到。蓝衣贝斯手、黄衣主唱、粉衣吉他手、绿衣鼓手和白衣键盘手在海边给山海写歌。小螃蟹也举起鼓棒。" fetchpriority="high"></figure>
-        <figure><img src="第二周2/02-突然停电了.png" alt="乐队第二话　突然停电了。台上的灯全灭了。观众举起黄色应援棒，喊着「我们有光！」" loading="lazy"></figure>
-        <figure><img src="第二周2/03-黄色的星海.png" alt="乐队第三话　黄色的星海。小七举着红话筒跃起，台下的黄色应援棒跟着歌声摇摆。「这一段，一起唱！」" loading="lazy"></figure>
-        <figure><img src="第二周2/04-留给你的票.png" alt="乐队第四话　留给你的票。乐队把一张跨年夜的票放进黄书包，送给带回山海的朋友。" loading="lazy"></figure>
+        <figure><div class="frame" data-mobile="pages/05-m-6eebc76b.jpg" data-full="pages/05-l-a6c56338.jpg" data-alt="乐队第一话　五色乐队报到。蓝衣贝斯手、黄衣主唱、粉衣吉他手、绿衣鼓手和白衣键盘手在海边给山海写歌。小螃蟹也举起鼓棒。"><noscript><img width="1086" height="1448" loading="lazy" src="pages/05-l-a6c56338.jpg" alt="乐队第一话　五色乐队报到。蓝衣贝斯手、黄衣主唱、粉衣吉他手、绿衣鼓手和白衣键盘手在海边给山海写歌。小螃蟹也举起鼓棒。"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/06-m-85619970.jpg" data-full="pages/06-l-e7434dd1.jpg" data-alt="乐队第二话　突然停电了。台上的灯全灭了。观众举起黄色应援棒，喊着「我们有光！」"><noscript><img width="1086" height="1448" loading="lazy" src="pages/06-l-e7434dd1.jpg" alt="乐队第二话　突然停电了。台上的灯全灭了。观众举起黄色应援棒，喊着「我们有光！」"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/07-m-caf8b7ab.jpg" data-full="pages/07-l-5eef266b.jpg" data-alt="乐队第三话　黄色的星海。小七举着红话筒跃起，台下的黄色应援棒跟着歌声摇摆。「这一段，一起唱！」"><noscript><img width="1086" height="1448" loading="lazy" src="pages/07-l-5eef266b.jpg" alt="乐队第三话　黄色的星海。小七举着红话筒跃起，台下的黄色应援棒跟着歌声摇摆。「这一段，一起唱！」"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/08-m-21d596b1.jpg" data-full="pages/08-l-f92be532.jpg" data-alt="乐队第四话　留给你的票。乐队把一张跨年夜的票放进黄书包，送给带回山海的朋友。"><noscript><img width="1086" height="1448" loading="lazy" src="pages/08-l-f92be532.jpg" alt="乐队第四话　留给你的票。乐队把一张跨年夜的票放进黄书包，送给带回山海的朋友。"></noscript></div></figure>
       </section>
       <section id="newyear" aria-label="六个人的零点">
         <h2>六个人的零点</h2>
-        <figure><img src="第三周2/01-第六位到了.png" alt="新年第一话　第六位到了。穿红夹克、背黄书包的小七带着跨年票，在海边小站和乐队碰头。" loading="lazy"></figure>
-        <figure><img src="第三周2/02-围巾牵好啦.png" alt="新年第二话　围巾牵好啦。六只小七牵着同一条红白长围巾，在雪地里跑向钟楼。" loading="lazy"></figure>
-        <figure><img src="第三周2/03-一起倒数.png" alt="新年第三话　一起倒数。六只小七穿上新年装，在红灯笼下倒数，迎来 2027 年。" loading="lazy"></figure>
-        <figure><img src="第三周2/04-新年第一张合照.png" alt="新年第四话　新年第一张合照。六位朋友在日出时合影，约好今年也要常见面。长椅上，黄书包旁边摆了六张车票。" loading="lazy"></figure>
+        <figure><div class="frame" data-mobile="pages/09-m-d05e77c6.jpg" data-full="pages/09-l-79b2037a.jpg" data-alt="新年第一话　第六位到了。穿红夹克、背黄书包的小七带着跨年票，在海边小站和乐队碰头。"><noscript><img width="1086" height="1448" loading="lazy" src="pages/09-l-79b2037a.jpg" alt="新年第一话　第六位到了。穿红夹克、背黄书包的小七带着跨年票，在海边小站和乐队碰头。"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/10-m-31ef5af1.jpg" data-full="pages/10-l-dc6e1dec.jpg" data-alt="新年第二话　围巾牵好啦。六只小七牵着同一条红白长围巾，在雪地里跑向钟楼。"><noscript><img width="1086" height="1448" loading="lazy" src="pages/10-l-dc6e1dec.jpg" alt="新年第二话　围巾牵好啦。六只小七牵着同一条红白长围巾，在雪地里跑向钟楼。"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/11-m-c309db00.jpg" data-full="pages/11-l-fcb7f03e.jpg" data-alt="新年第三话　一起倒数。六只小七穿上新年装，在红灯笼下倒数，迎来 2027 年。"><noscript><img width="1086" height="1448" loading="lazy" src="pages/11-l-fcb7f03e.jpg" alt="新年第三话　一起倒数。六只小七穿上新年装，在红灯笼下倒数，迎来 2027 年。"></noscript></div></figure>
+        <figure><div class="frame" data-mobile="pages/12-m-ea80dde0.jpg" data-full="pages/12-l-0f930a28.jpg" data-alt="新年第四话　新年第一张合照。六位朋友在日出时合影，约好今年也要常见面。长椅上，黄书包旁边摆了六张车票。"><noscript><img width="1086" height="1448" loading="lazy" src="pages/12-l-0f930a28.jpg" alt="新年第四话　新年第一张合照。六位朋友在日出时合影，约好今年也要常见面。长椅上，黄书包旁边摆了六张车票。"></noscript></div></figure>
       </section>
       <footer><a href="#band">↑　回到乐队</a><a href="#travel">从旅行读起</a></footer>
     </main>
   </div>
   <script>
-    const pages = [...document.querySelectorAll('figure')];
-    const tabs = [...document.querySelectorAll('nav a')];
+    const pages = Array.from(document.querySelectorAll('figure'));
+    const tabs = Array.from(document.querySelectorAll('nav a'));
     const position = document.querySelector('.position');
     const caption = document.querySelector('.caption');
     const header = document.querySelector('header');
-    let current = -1;
+    const frames = pages.map(el => el.querySelector('.frame'));
+    const entry = ['#travel','#band','#newyear'].includes(location.hash) ? location.hash : '#band';
+    const brief = frame => frame.dataset.alt.split('　').pop().split('。')[0];
+    let current = -1, direction = 1, timer, raf, printing = false;
+    const small = matchMedia('(max-width: 600px)');
+    function requestPage(index, priority) {
+      const frame = frames[index];
+      if (!frame) return;
+      if (frame.dataset.state) {
+        if (priority === 'high' && frame.dataset.state === 'loading')
+          frame.querySelector('img').setAttribute('fetchpriority','high');
+        return;
+      }
+      const file = small.matches && !printing ? frame.dataset.mobile : frame.dataset.full;
+      frame.dataset.state = 'loading';
+      const status = document.createElement('div');
+      status.className = 'waiting';
+      status.textContent = '正在加载 · ' + brief(frame);
+      status.setAttribute('aria-hidden','true');
+      const image = new Image();
+      image.alt = frame.dataset.alt;
+      image.width = 1086;
+      image.height = 1448;
+      image.setAttribute('fetchpriority',priority);
+      image.onload = () => {
+        frame.dataset.state = 'ready';
+        status.remove();
+        queueNext();
+      };
+      image.onerror = () => {
+        image.remove();
+        status.remove();
+        frame.dataset.state = 'error';
+        const retry = document.createElement('button');
+        retry.className = 'retry';
+        retry.type = 'button';
+        retry.textContent = '重新加载 · ' + brief(frame);
+        retry.onclick = () => {
+          retry.remove();
+          delete frame.dataset.state;
+          requestPage(index,'high');
+        };
+        frame.appendChild(retry);
+        queueNext();
+      };
+      frame.appendChild(status);
+      frame.appendChild(image);
+      image.src = file;
+    }
+    function queueNext() {
+      clearTimeout(timer);
+      if (printing || current < 0 || document.hidden) return;
+      timer = setTimeout(() => {
+        if (frames[current].dataset.state === 'loading') return;
+        const visible = pages.findIndex((p,i) => {
+          const rect = p.getBoundingClientRect();
+          return !frames[i].dataset.state && rect.top < innerHeight && rect.bottom > Math.max(0,header.getBoundingClientRect().bottom);
+        });
+        if (visible !== -1) {
+          requestPage(visible,'auto');
+          return;
+        }
+        if (frames.some(frame => frame.dataset.state === 'loading')) return;
+        if (navigator.connection && navigator.connection.saveData) return;
+        requestPage(current + direction,'low');
+      },120);
+    }
     function updatePage() {
       const offset = matchMedia('(max-width:840px), (max-height:555px)').matches
-        ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+        ? Math.max(0,header.getBoundingClientRect().bottom) : 0;
       const midpoint = offset + (innerHeight - offset) * .48;
       const page = pages.findIndex(item => item.getBoundingClientRect().bottom >= midpoint);
       const atEnd = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
       const index = atEnd || page < 0 ? pages.length - 1 : page;
-      if (index === current) return;
-      current = index;
-      position.firstElementChild.textContent = String(index + 1).padStart(2, '0');
-      caption.textContent = pages[index].querySelector('img').alt.split('　').pop().split('。')[0];
-      const section = pages[index].parentElement.id;
-      tabs.forEach(tab => {
-        if (tab.hash === '#' + section) tab.setAttribute('aria-current', 'location');
-        else tab.removeAttribute('aria-current');
-      });
+      if (index !== current) {
+        direction = current >= 0 && index === current-1 ? -1 : 1;
+        current = index;
+        position.firstElementChild.textContent = String(index+1).padStart(2,'0');
+        caption.textContent = brief(frames[index]);
+        const section = pages[index].parentElement.id;
+        tabs.forEach(tab => {
+          if (tab.hash === '#' + section) tab.setAttribute('aria-current','location');
+          else tab.removeAttribute('aria-current');
+        });
+        requestPage(index,'high');
+      }
+      queueNext();
+    }
+    function refresh() {
+      if (raf) return;
+      raf = requestAnimationFrame(() => { raf = 0; updatePage(); });
     }
     position.hidden = false;
-    if (!location.hash) document.getElementById('band').scrollIntoView({block:'start'});
-    addEventListener('scroll', updatePage, {passive:true});
-    addEventListener('resize', updatePage);
-    addEventListener('pageshow', updatePage);
-    addEventListener('beforeprint', () => document.querySelectorAll('img').forEach(img => img.loading = 'eager'));
-    if ('ResizeObserver' in window) new ResizeObserver(updatePage).observe(document.querySelector('main'));
+    document.querySelector(entry).scrollIntoView({block:'start'});
+    ['scroll','resize','pageshow','hashchange'].forEach(name => addEventListener(name,refresh,{passive:true}));
+    document.addEventListener('visibilitychange',refresh);
+    addEventListener('beforeprint',() => {
+      printing = true;
+      clearTimeout(timer);
+      frames.forEach((frame,i) => requestPage(i,'auto'));
+    });
+    addEventListener('afterprint',() => { printing = false; refresh(); });
+    if ('ResizeObserver' in window) new ResizeObserver(refresh).observe(document.querySelector('main'));
     updatePage();
   </script>
 </body>
